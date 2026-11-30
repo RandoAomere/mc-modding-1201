@@ -401,7 +401,7 @@ metafile = true
 
 [[files]]
 file = "mods/fantasy-mounts.pw.toml"
-hash = "922e3a0def988f755b3e4ef57c325718ecb34a8489697d8f8316e5acf86669a2"
+hash = "b2170f33aa6332f6ccf147eaca38d7183966a00cfed31382edd113e8ac9e958c"
 metafile = true
 
 [[files]]

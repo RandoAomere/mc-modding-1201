@@ -1,13 +1,13 @@
 name = "Fantasy Mounts"
-filename = "fantasy-2.3.2-1.20.1-forge.jar"
+filename = "fantasy-2.4.0-1.20.1-forge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "e669981a2036d650b4cffc3df1dd59f69e1dfdbd"
+hash = "c09ed99d9fd8878976d5d8f09771a4dd0c302566"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9746318
+file-id = 9882896
 project-id = 443101
