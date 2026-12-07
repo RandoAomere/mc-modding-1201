@@ -401,7 +401,7 @@ metafile = true
 
 [[files]]
 file = "mods/fantasy-mounts.pw.toml"
-hash = "b2170f33aa6332f6ccf147eaca38d7183966a00cfed31382edd113e8ac9e958c"
+hash = "123caa508b481a6c2bc3b4b7dd9d8b026838885505d6101f8927fe88ed96c12f"
 metafile = true
 
 [[files]]
@@ -824,8 +824,8 @@ file = "mods/tlm-agent-tweaks-1.0.0-beta.1-forge-1.20.1.jar"
 hash = "fe1d25ae4f2ff62466ed5996ca772c262820a5f8b1024239c84a76f5df3ac798"
 
 [[files]]
-file = "mods/tmrv.pw.toml"
-hash = "c60607bef0880b049a33d2c78cbbf889945c8a359c0ce3b29b136d6b825b7f67"
+file = "mods/tmrv-updated.pw.toml"
+hash = "db41654a307e2131e50b14ce6e4179e4e5ee7a3217ce26b11e78f644a985518f"
 metafile = true
 
 [[files]]
