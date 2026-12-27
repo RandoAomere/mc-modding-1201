@@ -1,13 +1,13 @@
 name = "Book of Dragons"
-filename = "bookofdragons-1.4.2-1.20.1.jar"
+filename = "bookofdragons-1.4.3-1.20.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "cb47451124f7be1bc60e0bfe07e8258fda553683"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/fJee0CPJ/versions/1WHkCVgq/bookofdragons-1.4.3-1.20.1.jar"
+hash-format = "sha512"
+hash = "3974d2c530b225e833f7fb054a80358cff27bb5c224e2cb1f56595d15aa4a1495e23a5749fd9f7561f8eabbb6153a2a76b011d65afbd0a7908ea933d5d25ea92"
 
 [update]
-[update.curseforge]
-file-id = 9692305
-project-id = 1413424
+[update.modrinth]
+mod-id = "fJee0CPJ"
+version = "1WHkCVgq"
