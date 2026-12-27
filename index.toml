@@ -824,6 +824,10 @@ file = "mods/tlm-agent-tweaks-1.0.0-beta.1-forge-1.20.1.jar"
 hash = "fe1d25ae4f2ff62466ed5996ca772c262820a5f8b1024239c84a76f5df3ac798"
 
 [[files]]
+file = "mods/tlm-mimo-tts-1.0.1-forge-1.20.1.jar"
+hash = "48902df2acbcfb8cc4b9cadb912330aad74d33dc3a55f4b6db052d07927ca919"
+
+[[files]]
 file = "mods/tmrv-updated.pw.toml"
 hash = "db41654a307e2131e50b14ce6e4179e4e5ee7a3217ce26b11e78f644a985518f"
 metafile = true
