@@ -834,11 +834,6 @@ hash = "b8045b5cd3b12a300913a6fc066fb4d7a0c9c9ece468dcf604a5648d4c283d59"
 metafile = true
 
 [[files]]
-file = "mods/touhoulittlemaid-mimo-tts.pw.toml"
-hash = "d778c174f311d483bbd1502693cda8aac248c8f28ad48f2ab0cf1ef32b201bf2"
-metafile = true
-
-[[files]]
 file = "mods/touhoulittlemaid-self-talk.pw.toml"
 hash = "880ec37bc4047d178367f084a9c8e98f1a18d28cbe7765c1a8cb83eaccba8cac"
 metafile = true
